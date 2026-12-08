@@ -39,7 +39,7 @@ A machine learning API that predicts insurance premium from user details. It is 
 
 ### Prerequisites
 
-- Python 3.10 or higher
+- Python 3.10-12 or higher
 - pip
 - Docker (optional)
 
