@@ -1,0 +1,19 @@
+# Use Python 3.11 base image
+FROM python:3.12
+
+# Set working directory
+WORKDIR /app
+
+# Copy requirements and install dependencies
+COPY requirements.txt .
+RUN pip install --default-timeout=100 --no-cache-dir -r requirements.txt
+
+
+# Copy rest of application code
+COPY . .
+
+# Expose the application port
+EXPOSE 8000
+
+# Command to start FastAPI application
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
